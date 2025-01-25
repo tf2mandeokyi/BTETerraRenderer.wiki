@@ -11,7 +11,7 @@ You will need:
 
 This section is the summary of the Google Map Tiles API documentation.
 
-If you find this summary old or need more information, please visit [their page](https://developers.google.com/maps/documentation/tile/3d-tiles).
+If you find this summary old or need more information, please visit [their page](https://developers.google.com/maps/documentation/tile/get-api-key).
 
 1. Log in to the [`Google Cloud Console`](https://console.cloud.google.com/)
 2. Navigate to the [`Map Tiles API`](https://console.cloud.google.com/marketplace/product/google/tile.googleapis.com) page and press `Enable`
