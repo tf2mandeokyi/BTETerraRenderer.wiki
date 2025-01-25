@@ -18,7 +18,6 @@ If you find this summary old or need more information, please visit [their page]
 3. Enter your billing account
    - You can skip this section if you already have one
    - If you don't load too many 3d models nor share your API key with anyone, it will cost you $0.02~0.03/day on average
-   - New Google Cloud accounts will have a free $300 credit
    - Check your billing status on the [`Billing`](https://console.cloud.google.com/billing) page
 4. On the [`Credentials`](https://console.cloud.google.com/project/_/google/maps-apis/credentials?utm_source=Docs_CreateAPIKey&utm_content=Docs_tile) page,
 click `Create credentials` > `API key`
