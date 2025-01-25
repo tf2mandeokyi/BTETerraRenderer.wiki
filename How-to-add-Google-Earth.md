@@ -47,3 +47,13 @@ categories:
 ```
 7. Replace the `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx` part with your API key
 8. Save and close the file
+
+## Map settings
+
+![image](https://github.com/user-attachments/assets/40e806fc-79eb-4545-a808-ff292bd0f458)
+
+- Render radius: Minimum distance from the camera to tiles for rendering
+- LOD factor: Level-of-Detail factor. Lower this to enhance performance, or higher this to see more details
+- Enable Texture: Enables model textures. If disabled, models will turn white with shades applied
+- Render surroundings: Whether to fully render the unnecessary tiles when building. You can turn this off for performance, or on to see more details.
+- Apply Y-axis distortion: You can turn this on to prevent 3d models from looking "squished" in highly distorted areas (such as Nordic, East Asia, Western Australia, Argentina, etc.)
