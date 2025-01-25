@@ -47,6 +47,7 @@ categories:
 ```
 7. Replace the `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx` part with your API key
 8. Save and close the file
+9. Launch Minecraft. If you've been running it during this process, click the `Reload Maps` button in the UI
 
 ## Map settings
 
