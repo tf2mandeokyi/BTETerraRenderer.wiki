@@ -22,7 +22,7 @@ Follow these steps to acquire an API key from Google Maps:
 4. **Create API Credentials**
    - Go to the [`Credentials`](https://console.cloud.google.com/project/_/google/maps-apis/credentials?utm_source=Docs_CreateAPIKey&utm_content=Docs_tile) page.
    - Click on `Create credentials` and select `API key`.
-   - Copy the generated API. It should resemble `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+   - Copy the generated key. It should resemble `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA`
    - Click `Close` after copying the key.
 
 For a more detailed overview, please visit the [Google Maps Tile API documentation](https://developers.google.com/maps/documentation/tile/get-api-key).
@@ -51,13 +51,13 @@ categories:
       google_earth:
         type: ogc3dtiles
         name: "Google Earth 3d"
-        tile_url: https://tile.googleapis.com/v1/3dtiles/root.json?key=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+        tile_url: https://tile.googleapis.com/v1/3dtiles/root.json?key=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
         max_thread: 64
         rotate_model_x: true
         geoid: egm96
 ```
 7. **Insert Your API Key**
-   - Replace `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx` with the API key you obtained earlier.
+   - Replace `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA` with the API key you obtained earlier.
    - Ensure there are no extra spaces or characters in the key.
 8. **Save and Close the File**
    - After inserting the API key, save the file and close the text editor.
