@@ -7,6 +7,13 @@ You will need:
 - **Google Cloud Account**: Requires a credit card for billing
 - **Text Editor**: Such as [`Notepad++`](https://notepad-plus-plus.org/) or any preferred editor
 
+## ⚠️ Notes ⚠️
+
+- Each map reload gives you 3 hours of session time. Try reloading if they don't appear.
+- Every time you hit the `Reload maps` button there will be a **0.006 USD** fee.
+- Google offers a free tier, but usage beyond the free limits will incur charges.
+- Secure your API key against anyone to prevent unauthorized usage.
+
 ## Obtaining Your Google Maps API Key
 
 Follow these steps to acquire an API key from Google Maps:
@@ -63,13 +70,6 @@ categories:
    - After inserting the API key, save the file and close the text editor.
 9. **Launch Minecraft or Reload**
    - Start Minecraft. If Minecraft was already running during this setup, click the `Reload Maps` button within the mod's UI to apply the changes.
-
-## ⚠️ Notes ⚠️
-
-- Each map reload gives you 3 hours of session time. Try reloading if they don't appear.
-- Every time you hit the `Reload maps` button there will be a **0.006 USD** fee.
-- Google offers a free tier, but usage beyond the free limits will incur charges.
-- Secure your API key against anyone to prevent unauthorized usage.
 
 ## Configuring Map settings
 
