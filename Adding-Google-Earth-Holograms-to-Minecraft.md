@@ -25,11 +25,6 @@ Follow these steps to acquire an API key from Google Maps:
    - Copy the generated API. It should resemble `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
    - Click `Close` after copying the key.
 
-- **Note:** Each map reload gives you 3 hours of session time. Try reloading if they don't appear.
-- **Note:** Every time you hit the `Reload maps` button there will be a **0.006 USD** fee.
-- **Note:** Google offers a free tier, but usage beyond the free limits will incur charges.
-- **Note:** Keep your API key confidential to prevent unauthorized usage.
-
 For a more detailed overview, please visit the [Google Maps Tile API documentation](https://developers.google.com/maps/documentation/tile/get-api-key).
 
 ## Adding it into Minecraft
@@ -68,6 +63,13 @@ categories:
    - After inserting the API key, save the file and close the text editor.
 9. **Launch Minecraft or Reload**
    - Start Minecraft. If Minecraft was already running during this setup, click the `Reload Maps` button within the mod's UI to apply the changes.
+
+## Notes
+
+- Each map reload gives you 3 hours of session time. Try reloading if they don't appear.
+- Every time you hit the `Reload maps` button there will be a **0.006 USD** fee.
+- Google offers a free tier, but usage beyond the free limits will incur charges.
+- Secure your API key against anyone to prevent unauthorized usage.
 
 ## Configuring Map settings
 
