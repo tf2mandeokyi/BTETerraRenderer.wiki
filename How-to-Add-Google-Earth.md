@@ -64,7 +64,7 @@ categories:
 9. **Launch Minecraft or Reload**
    - Start Minecraft. If Minecraft was already running during this setup, click the `Reload Maps` button within the mod's UI to apply the changes.
 
-## Notes
+## ⚠️ Notes ⚠️
 
 - Each map reload gives you 3 hours of session time. Try reloading if they don't appear.
 - Every time you hit the `Reload maps` button there will be a **0.006 USD** fee.
