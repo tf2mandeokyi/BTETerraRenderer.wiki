@@ -39,7 +39,7 @@ For a more detailed overview, please visit the [Google Maps Tile API documentati
 1. **Navigate to the Mod's Map Configuration Folder**
    - If you were running Minecraft,
       1. Enter a single-player world or a server.
-      2. Press the slash key `~` next to the `1` key on your keyboard.
+      2. Press the tilde/backtick key `~` next to the `1` key on your keyboard.
       3. Click the `Open maps folder...` button.
    - But if you weren't,
       1. Launch the `Minecraft Launcher` and navigate to the `Installations` tab.
