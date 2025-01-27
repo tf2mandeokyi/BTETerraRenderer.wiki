@@ -32,7 +32,11 @@ Follow these steps to acquire an API key from Google Maps:
    - Copy the generated key. It should resemble `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA`
    - Click `Close` after copying the key.
 
-For a more detailed overview, please visit the [Google Maps Tile API documentation](https://developers.google.com/maps/documentation/tile/get-api-key).
+For a more detailed overview, please visit these websites:
+- [Use API Keys with Map Tiles API](https://developers.google.com/maps/documentation/tile/get-api-key)
+- [Map Tiles API Usage and Billing](https://developers.google.com/maps/documentation/tile/usage-and-billing)
+- [Map Tiles API Policies](https://developers.google.com/maps/documentation/tile/policies)
+- [Google Maps Platform Terms of Service](https://cloud.google.com/maps-platform/terms#3.-license.)
 
 ## Adding it into Minecraft
 
