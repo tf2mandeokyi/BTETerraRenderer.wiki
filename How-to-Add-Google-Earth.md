@@ -36,20 +36,21 @@ For a more detailed overview, please visit the [Google Maps Tile API documentati
 
 ## Adding it into Minecraft
 
-1. **Open Minecraft Launcher**
-   - Launch the `Minecraft Launcher` and navigate to the `Installations` tab.
-2. **Select the Appropriate Profile**
-   - Choose the installation profile where the mod is installed.
-3. **Access the `.minecraft` Directory**
-   - Hover over the selected profile and click the **folder icon** to open the `.minecraft` directory.
-4. **Navigate to the Mod's Configuration Folder**
-   - Go to `config` > `bteterrarenderer` > `maps`.
-   - *Note:* Please create these folders if you need them.
-5. **Create a New YAML Configuration File**
+1. **Navigate to the Mod's Map Configuration Folder**
+   - If you were running Minecraft,
+      1. Enter a single-player world or a server.
+      2. Press the slash key `~` next to the `1` key on your keyboard.
+      3. Click the `Open maps folder...` button.
+   - But if you weren't,
+      1. Launch the `Minecraft Launcher` and navigate to the `Installations` tab.
+      2. Choose the installation profile where the mod is installed.
+      3. Hover over the selected profile and click the **folder icon** to open the `.minecraft` directory.
+      4. Go to `config` > `bteterrarenderer` > `maps`.
+2. **Create a New YAML Configuration File**
    - Create a new file with a `.yml` extension inside the' maps' folder.
    - **Note:** Recommended file name is `google_earth.yml`.
    - **Note:** Ensure the extension is `.yml`, not `.txt` or `.yml.txt`.
-6. **Edit the YAML File**
+3. **Edit the YAML File**
    - Open the newly created `.yml` file in your text editor.
    - Paste the following content:
 ```yml
@@ -63,12 +64,12 @@ categories:
         rotate_model_x: true
         geoid: egm96
 ```
-7. **Insert Your API Key**
+4. **Insert Your API Key**
    - Replace `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA` with the API key you obtained earlier.
    - Ensure there are no extra spaces or characters in the key.
-8. **Save and Close the File**
+5. **Save and Close the File**
    - After inserting the API key, save the file and close the text editor.
-9. **Launch Minecraft or Reload**
+6. **Launch Minecraft or Reload**
    - Start Minecraft. If Minecraft was already running during this setup, click the `Reload Maps` button within the mod's UI to apply the changes.
 
 ## Configuring Map settings
