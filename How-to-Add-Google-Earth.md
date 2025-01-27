@@ -1,6 +1,6 @@
 ![2025-01-25_23 45 43](https://github.com/user-attachments/assets/875bb108-9de3-46a7-b520-fd200c4fbf50)
 
-This guide will walk you through adding [`Google Earth`](https://earth.google.com/web) holograms into Minecraft using this mod.
+This guide will walk you through using this mod to add [`Google Earth`](https://earth.google.com/web) holograms to Minecraft.
 
 You will need:
 - **This Mod**: Version 1.03.3 or higher
@@ -44,9 +44,9 @@ For a more detailed overview, please visit the [Google Maps Tile API documentati
    - Hover over the selected profile and click the **folder icon** to open the `.minecraft` directory.
 4. **Navigate to the Mod's Configuration Folder**
    - Go to `config` > `bteterrarenderer` > `maps`.
-   - *Note:* Create these folders if they do not already exist.
+   - *Note:* Please create these folders if you need them.
 5. **Create a New YAML Configuration File**
-   - Inside the `maps` folder, create a new file with a `.yml` extension.
+   - Create a new file with a `.yml` extension inside the' maps' folder.
    - **Note:** Recommended file name is `google_earth.yml`.
    - **Note:** Ensure the extension is `.yml`, not `.txt` or `.yml.txt`.
 6. **Edit the YAML File**
@@ -80,7 +80,7 @@ Customize how the holograms are rendered in your Minecraft world using the follo
 - **Render radius**: Sets the minimum distance from the camera at which tiles begin rendering
 - **LOD factor**: Determines the detail level of the rendered models. Lower values enhance performance; higher values provide more detail
 - **Enable Texture**: Toggles the display of model textures. If disabled, models appear white with shading
-- **Render surroundings**: Controls whether additional, potentially unnecessary tiles are rendered during building. Disable to improve performance or enable to view more details
+- **Render surroundings**: Controls whether additional, potentially unnecessary tiles are rendered during building. Disable to improve performance, or enable to see more details
 - **Apply Y-axis distortion**: Prevents models from appearing "squished." This corrects the appearance of 3D models in areas with significant geographic distortion (e.g. Nordic regions, East Asia, Western Australia, Argentina)
 
 | BTE distortion map |
