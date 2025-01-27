@@ -59,7 +59,7 @@ categories:
         type: ogc3dtiles
         name: "Google Earth 3d"
         tile_url: https://tile.googleapis.com/v1/3dtiles/root.json?key=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-        max_thread: 64
+        max_thread: 8
         rotate_model_x: true
         geoid: egm96
 ```
