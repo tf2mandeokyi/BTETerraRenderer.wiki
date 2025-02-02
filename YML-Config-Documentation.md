@@ -152,7 +152,7 @@ The file names can be anything except `default_projections.yml`.
 
 ### example_projections.yml
 
-See [`default_projections.yml`](core/src/main/resources/assets/bteterrarenderer/default_projections.yml) for more examples
+See [`default_projections.yml`](https://github.com/tf2mandeokyi/BTETerraRenderer/blob/master/core/src/main/resources/assets/bteterrarenderer/default_projections.yml) for more examples
 
 ```yaml
 tile_projections:
