@@ -22,7 +22,7 @@ Object properties are listed in [the structure table](#type-tilemapservice).
 
 ### `example_maps.yml`
 
-See [`default_maps.yml`](core/src/main/resources/assets/bteterrarenderer/default_maps.yml) for more examples
+See [`default_maps.yml`](https://github.com/tf2mandeokyi/BTETerraRenderer/blob/master/core/src/main/resources/assets/bteterrarenderer/default_maps.yml) for more examples
 
 ```yaml
 categories:
