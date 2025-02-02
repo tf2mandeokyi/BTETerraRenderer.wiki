@@ -67,12 +67,12 @@ categories:
         en_us: [
           {
             "text":"Google Terms of Service","color":"aqua","underlined":true,
-            "clickEvent":{"action":"open_url","value":"https://policies.google.com/terms?hl=en"}
+            "clickEvent":{"action":"open_url","value":"http://www.google.com/intl/en/policies/terms"}
           },
           {"text":"\n\n","color":"white"},
           {
             "text":"Google Privacy Policy","color":"aqua","underlined":true,
-            "clickEvent":{"action":"open_url","value":"https://policies.google.com/privacy"}
+            "clickEvent":{"action":"open_url","value":"http://www.google.com/policies/privacy"}
           }
         ]
       tile_url: https://tile.googleapis.com/v1/3dtiles/root.json?key=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
