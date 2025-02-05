@@ -54,7 +54,7 @@ For a more detailed overview, please visit these websites:
       3. Hover over the selected profile and click the **folder icon** to open the `.minecraft` directory.
       4. Go to `config` > `bteterrarenderer` > `maps`.
 2. **Create a New YAML Configuration File**
-   - Create a new file with a `.yml` extension inside the' maps' folder.
+   - Create a new file with a `.yml` extension inside the `maps` folder.
    - **Note:** Recommended file name is `google_earth.yml`.
    - **Note:** Ensure the extension is `.yml`, not `.txt` or `.yml.txt`.
 3. **Edit the YAML File**
@@ -66,18 +66,9 @@ categories:
     google_earth:
       type: ogc3dtiles
       name: "Google Earth 3d"
+      hud_image: https://i.imgur.com/pCnsj6x.png
       copyright:
-        en_us: [
-          {
-            "text":"Google Terms of Service","color":"aqua","underlined":true,
-            "clickEvent":{"action":"open_url","value":"http://www.google.com/intl/en/policies/terms"}
-          },
-          {"text":"\n\n","color":"white"},
-          {
-            "text":"Google Privacy Policy","color":"aqua","underlined":true,
-            "clickEvent":{"action":"open_url","value":"http://www.google.com/policies/privacy"}
-          }
-        ]
+        en_us: [{"text":"Google Terms of Service","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"http://www.google.com/intl/en/policies/terms"}},{"text":"\n\n","color":"white"},{"text":"Google Privacy Policy","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"http://www.google.com/policies/privacy"}}]
       tile_url: https://tile.googleapis.com/v1/3dtiles/root.json?key=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
       max_thread: 8
       rotate_model_x: true
