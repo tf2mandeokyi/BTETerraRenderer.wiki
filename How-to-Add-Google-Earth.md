@@ -10,8 +10,11 @@ You will need:
 ## ⚠️ Notes ⚠️
 
 - Each map reload gives you 3 hours of session time. Try reloading if they don't appear.
-- Every time you hit the `Reload maps` button there will be a **0.006 USD** fee.
-- Google offers a free tier, but usage beyond the free limits will incur charges.
+- Google offers a free credit. The free credits are as follows:
+   - Until March 1st, 2025, **free 200 USD credits per month**
+   - From March 1st, 2025, **free 1,000 root tile requests per month**
+- Every time a root tile request happens it will cost you a 0.006 USD fee.
+- The root tile requests happen when you hit the `Reload Maps` button or enable the hologram for the first time after launching Minecraft.
 - Secure your API key against anyone to prevent unauthorized usage.
 
 ## Obtaining Your Google Maps API Key
