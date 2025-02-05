@@ -3,7 +3,7 @@
 This guide will walk you through using this mod to add [`Google Earth`](https://earth.google.com/web) holograms to Minecraft.
 
 You will need:
-- **This Mod**: Version 1.03.3 or higher
+- **This Mod**: Version 1.03.4 or higher
 - **Google Cloud Account**: Requires a credit card for billing
 - **Text Editor**: Such as [`Notepad++`](https://notepad-plus-plus.org/) or any preferred editor
 
