@@ -1,4 +1,4 @@
-![2025-01-25_23 45 43](https://github.com/user-attachments/assets/875bb108-9de3-46a7-b520-fd200c4fbf50)
+![2025-02-09_15 52 23](https://github.com/user-attachments/assets/f166ae69-6a1e-4623-bd10-6d2148dc2a64)
 
 This guide will walk you through using this mod to add [`Google Earth`](https://earth.google.com/web) holograms to Minecraft.
 
@@ -65,7 +65,8 @@ categories:
   Global:
     google_earth:
       type: ogc3dtiles
-      name: "Google Earth 3d"
+      name:
+        en_us: "Google Earth 3d"
       hud_image: https://i.imgur.com/pCnsj6x.png
       copyright:
         en_us: [{"text":"Google Terms of Service","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"http://www.google.com/intl/en/policies/terms"}},{"text":"\n\n","color":"white"},{"text":"Google Privacy Policy","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"http://www.google.com/policies/privacy"}}]
