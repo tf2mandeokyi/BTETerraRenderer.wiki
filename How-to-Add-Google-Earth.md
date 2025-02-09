@@ -87,11 +87,12 @@ categories:
 
 Customize how the holograms are rendered in your Minecraft world using the following settings:
 
-![image](https://github.com/user-attachments/assets/40e806fc-79eb-4545-a808-ff292bd0f458)
+![image](https://github.com/user-attachments/assets/e48760e4-c9fc-4a95-9520-0b29d9bbc43e)
 
 - **Render radius**: Sets the minimum distance from the camera at which tiles begin rendering
 - **LOD factor**: Determines the detail level of the rendered models. Lower values enhance performance; higher values provide more detail
-- **Enable Texture**: Toggles the display of model textures. If disabled, models appear white with shading
+- **Culling**: Controls whether only the front-facing sides of meshes should be rendered. This change is purely visual and does not affect performance
+- **Texture**: Toggles the display of model textures. If disabled, models appear white with shading
 - **Render surroundings**: Controls whether additional, potentially unnecessary tiles are rendered during building. Disable to improve performance, or enable to see more details
 - **Apply Y-axis distortion**: Prevents models from appearing "squished." This corrects the appearance of 3D models in areas with significant geographic distortion (e.g. Nordic regions, East Asia, Western Australia, Argentina)
 
